@@ -1,0 +1,3932 @@
+[
+  {
+    "file": "ORM Injection Testing.md",
+    "name": "ORM Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "orm",
+      "hql",
+      "jpql",
+      "activerecord"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89",
+      "CWE-564"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoint filters/sorts/search backed by an ORM. Error messages mention `HQL`, `JPQL`, `QuerySyntaxException`, `ActiveRecord`, `SequelizeData"
+  },
+  {
+    "file": "RCE via SQLi.md",
+    "name": "rce-injection-hunter",
+    "category": "injection",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated threat-hunting agent for injection-to-RCE chains, centered on a MongoDB + Redis stack. Covers MongoDB NoSQL injection (operator/JS injection, auth byp"
+  },
+  {
+    "file": "XPath Injection Testing.md",
+    "name": "XPath Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "xpath",
+      "xml"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-643"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoint queries an XML datastore (users.xml, products.xml) or an XPath expression against an XML document. Login forms backed by XML user f"
+  },
+  {
+    "file": "account-takeover-through-logic-flaws.md",
+    "name": "Account Takeover Through Logic Flaws",
+    "category": "logic",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "logic",
+      "ato",
+      "takeover",
+      "chain"
+    ],
+    "owasp": [
+      "A04:2021",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-287",
+      "CWE-620"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"can I takeover an account?\" After `99` found multiple logic flaws. Any \"email change\" / \"password change\" / \"profile update\" en"
+  },
+  {
+    "file": "api-key-exposure.md",
+    "name": "API Key Exposure Testing",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "api-key",
+      "secret"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-798",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "API Key Exposure Testing"
+  },
+  {
+    "file": "api-key-leakage.md",
+    "name": "API Key Leakage (Redirect)",
+    "category": "api",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "api",
+      "api-key",
+      "disclosure",
+      "redirect"
+    ],
+    "owasp": [
+      "API2:2023",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-798",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": "127-api-key-exposure",
+    "stub": true,
+    "summary": "API Key Leakage (Redirect)"
+  },
+  {
+    "file": "api-rate-limiting-issues.md",
+    "name": "API Rate Limiting Issues (Redirect)",
+    "category": "api",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "api",
+      "rate-limit",
+      "redirect"
+    ],
+    "owasp": [
+      "API4:2023",
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-799",
+      "CWE-770"
+    ],
+    "orchestrator": false,
+    "canonical": "22-brute-force-protection-bypass",
+    "stub": true,
+    "summary": "API Rate Limiting Issues (Redirect)"
+  },
+  {
+    "file": "api-token-leakage.md",
+    "name": "API Token Leakage (Redirect)",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "token",
+      "disclosure",
+      "redirect"
+    ],
+    "owasp": [
+      "API2:2023",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-522"
+    ],
+    "orchestrator": false,
+    "canonical": "63-session-token-leakage",
+    "stub": true,
+    "summary": "API Token Leakage (Redirect)"
+  },
+  {
+    "file": "api-version-disclosure.md",
+    "name": "API Version Disclosure (Redirect)",
+    "category": "api",
+    "severity": "low",
+    "tags": [
+      "vapt",
+      "api",
+      "version",
+      "disclosure",
+      "redirect"
+    ],
+    "owasp": [
+      "API9:2023",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": "112-version-disclosure",
+    "stub": true,
+    "summary": "API Version Disclosure (Redirect)"
+  },
+  {
+    "file": "arbitrary-file-read.md",
+    "name": "Arbitrary File Read Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "read",
+      "traversal",
+      "outcome"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-23",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "After running `80` / `81` / `85` — you may have read files via multiple techniques. When a report needs \"arbitrary file read\" as a single ou"
+  },
+  {
+    "file": "arbitrary-file-write.md",
+    "name": "Arbitrary File Write Testing",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "write",
+      "traversal",
+      "rce"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-23",
+      "CWE-73"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Upload endpoint with path traversal in filename. Export / save / create endpoints with path param. Log file writing with user-controlled con"
+  },
+  {
+    "file": "authentication-bypass.md",
+    "name": "Authentication Bypass Testing (Orchestrator)",
+    "category": "authentication",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "auth",
+      "bypass",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-306",
+      "CWE-288",
+      "CWE-639"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Entry point for any authentication bypass assessment. After authentication set (`19`–`32`) and client-side set (`42`–`46`) are loaded — this"
+  },
+  {
+    "file": "authentication-logic-flaws.md",
+    "name": "Authentication Logic Flaws Testing",
+    "category": "authentication",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "auth",
+      "logic",
+      "bypass"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-840",
+      "CWE-799"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Multi-step login (password → MFA). Password reset flow. Account creation flow. Email verification flow. Registration → verification → first "
+  },
+  {
+    "file": "backup-database-exposure.md",
+    "name": "Backup Database Exposure Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "backup",
+      "database",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-530",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Backup Database Exposure Testing (Consolidator)"
+  },
+  {
+    "file": "bfla.md",
+    "name": "Broken Function Level Authorization (Redirect)",
+    "category": "api",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "api",
+      "authz",
+      "bfla",
+      "redirect"
+    ],
+    "owasp": [
+      "API5:2023",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-285",
+      "CWE-862"
+    ],
+    "orchestrator": false,
+    "canonical": "54-missing-function-level-access-control",
+    "stub": true,
+    "summary": "Broken Function Level Authorization (Redirect)"
+  },
+  {
+    "file": "blind-sql-injection.md",
+    "name": "Blind SQL Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "sqli",
+      "blind"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any parameter suspected of SQLi but no visible error or data. Login, search, filter, sort, ID params. HTTP headers (`User-Agent`, `Referer`,"
+  },
+  {
+    "file": "blind-xss.md",
+    "name": "Blind Cross-Site Scripting Testing",
+    "category": "xss",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "xss",
+      "blind",
+      "oob",
+      "stored"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Stored inputs rendered only to admins or internal users. Contact forms, support tickets, feedback, reviews, user-agent, referer, headers, lo"
+  },
+  {
+    "file": "boolean-based-sql-injection.md",
+    "name": "Boolean-Based SQL Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "sqli",
+      "boolean",
+      "blind"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Blind SQLi where a true predicate and a false predicate produce different responses (status, length, content, error). Login endpoints where "
+  },
+  {
+    "file": "bopla.md",
+    "name": "Broken Object Property Level Authorization (Redirect)",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "authz",
+      "bopla",
+      "redirect"
+    ],
+    "owasp": [
+      "API3:2023",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-213",
+      "CWE-915"
+    ],
+    "orchestrator": false,
+    "canonical": "60-broken-object-property-level-authorization",
+    "stub": true,
+    "summary": "Broken Object Property Level Authorization (Redirect)"
+  },
+  {
+    "file": "broken-object-property-level-authorization.md",
+    "name": "Broken Object Property-Level Authorization (BOPLA)",
+    "category": "authorization",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "authz",
+      "bopla",
+      "field-level",
+      "api"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-213",
+      "CWE-915",
+      "CWE-285"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any API returning JSON with fields. Any `GET` that returns user / account / order / product / invoice objects. Any `PUT`/`PATCH` accepting f"
+  },
+  {
+    "file": "business-logic-vulnerabilities.md",
+    "name": "Business Logic Vulnerability Testing",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "business-logic",
+      "workflow",
+      "price",
+      "coupon"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-841",
+      "CWE-799"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any** application with business flows: E-commerce: cart, checkout, payment, coupon, refund, shipping. SaaS: subscription, trial, plan change"
+  },
+  {
+    "file": "clickjacking.md",
+    "name": "Clickjacking Testing",
+    "category": "client-side",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "clickjacking",
+      "iframe",
+      "ui-redress"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-1021",
+      "CWE-693"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any page with state-changing buttons (delete, transfer, send, buy, like, follow, share). Login/registration pages. Account settings (email c"
+  },
+  {
+    "file": "code-injection.md",
+    "name": "Code Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "code",
+      "eval",
+      "rce"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-94",
+      "CWE-95",
+      "CWE-96"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoints with `eval`, `exec`, `system`, `popen`, `Runtime.exec`. Template engines evaluating code (not just EL). Dynamic `include`/`require"
+  },
+  {
+    "file": "cors-misconfiguration.md",
+    "name": "Cross-Origin Resource Sharing (CORS) Misconfiguration Testing",
+    "category": "client-side",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "cors",
+      "cross-origin",
+      "headers"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-346",
+      "CWE-200",
+      "CWE-942"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "API endpoints with `Access-Control-Allow-Origin` (ACAO) header. Authenticated APIs accessed by SPAs. Endpoints with `Access-Control-Allow-Cr"
+  },
+  {
+    "file": "coupon-abuse.md",
+    "name": "Coupon Abuse (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "coupon",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-799"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Coupon Abuse (Consolidator)"
+  },
+  {
+    "file": "credential-stuffing.md",
+    "name": "Credential Stuffing Testing",
+    "category": "authentication",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "auth",
+      "credential-stuffing",
+      "brute-force",
+      "breach"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-307",
+      "CWE-522"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login endpoint (web or API). Any credential-based authentication. Endpoint that accepts username + password. Mobile app login endpoints. SSO"
+  },
+  {
+    "file": "crlf-injection.md",
+    "name": "CRLF Injection Testing",
+    "category": "injection",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "injection",
+      "crlf",
+      "header",
+      "encoding"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-93",
+      "CWE-113"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Parameters reflected into `Location`, `Set-Cookie`, `Content-Disposition`, custom headers. Redirect endpoints (`?next=`, `?url=`, `?return=`"
+  },
+  {
+    "file": "cross-site-script-inclusion.md",
+    "name": "Cross-Site Script Inclusion (XSSI) Testing",
+    "category": "client-side",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "xssi",
+      "cors",
+      "jsonp",
+      "script-inclusion"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-346",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Authenticated JSON/JS endpoints that don't set `X-Content-Type-Options: nosniff` and don't prefix responses. JSONP endpoints (`?callback=`)."
+  },
+  {
+    "file": "cross-site-websocket-hijacking.md",
+    "name": "Cross-Site WebSocket Hijacking (CSWSH) Testing",
+    "category": "client-side",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "websocket",
+      "cswsh",
+      "cors",
+      "cross-origin"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-346",
+      "CWE-200",
+      "CWE-352"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any WebSocket endpoint. Chat, notifications, live updates, collaborative editing. Real-time dashboards. GraphQL subscriptions. Socket.IO end"
+  },
+  {
+    "file": "csrf-hunter.md",
+    "name": "csrf-hunter",
+    "category": "session",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated threat-hunting agent for Cross-Site Request Forgery (CSRF). Use when hunting for state-changing requests that lack a per-session, server-verified anti"
+  },
+  {
+    "file": "css-injection.md",
+    "name": "CSS Injection Testing",
+    "category": "injection",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "injection",
+      "css",
+      "client-side",
+      "exfil"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79",
+      "CWE-83"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Parameters reflected inside `\u003Cstyle\u003E` blocks or `style=\"...\"` attributes. Custom CSS fields (\"theme\", \"custom styles\", \"branding\"). User-con"
+  },
+  {
+    "file": "database-credential-exposure.md",
+    "name": "Database Credential Exposure Testing",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "database",
+      "credentials"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-798",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Database Credential Exposure Testing"
+  },
+  {
+    "file": "debug-mode-enabled.md",
+    "name": "Debug Mode Enabled Testing",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "debug",
+      "disclosure",
+      "rce"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-489",
+      "CWE-215"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any production app. Framework-specific debug endpoints."
+  },
+  {
+    "file": "default-application-credentials.md",
+    "name": "Default Application Credentials (Consolidator)",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "default-creds",
+      "consolidator"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-1392",
+      "CWE-798"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Admin panel reachable (cross-ref `107`). Newly deployed service. Vendor / product identifiable."
+  },
+  {
+    "file": "default-server-configuration.md",
+    "name": "Default Server Configuration Testing (Orchestrator)",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "misconfig",
+      "defaults",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-1188",
+      "CWE-1059"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app with identifiable server / framework. Fresh installs, default directories, unmodified configs."
+  },
+  {
+    "file": "directory-listing-enabled.md",
+    "name": "Directory Listing Enabled Testing",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "misconfig",
+      "directory-listing"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-548",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any directory served statically. Common paths: `/uploads/`, `/files/`, `/static/`, `/assets/`, `/backup/`, `/logs/`, `/uploads/users/`, `/pu"
+  },
+  {
+    "file": "directory-traversal.md",
+    "name": "Directory Traversal Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "traversal",
+      "directory"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-23",
+      "CWE-35",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint accepting a filename / path / file ID. Download endpoints. File viewer endpoints. Static asset serving. Image resize / thumbnai"
+  },
+  {
+    "file": "discount-manipulation.md",
+    "name": "Discount Manipulation (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "discount",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Discount Manipulation (Consolidator)"
+  },
+  {
+    "file": "dom-xss.md",
+    "name": "DOM-Based Cross-Site Scripting Testing",
+    "category": "xss",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "xss",
+      "dom",
+      "client-side",
+      "javascript"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "SPAs (React, Angular, Vue) that read `location`, `document.referrer`, `window.name`, `postMessage`, `localStorage`. Endpoints whose HTML is "
+  },
+  {
+    "file": "duplicate-transaction.md",
+    "name": "Duplicate Transaction Testing",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "duplicate",
+      "transaction",
+      "idempotency"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-362",
+      "CWE-840",
+      "CWE-799"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Payment / charge endpoint (Stripe-like). Order creation endpoint. Email / SMS / notification send. Subscription / plan upgrade. Any \"one-tim"
+  },
+  {
+    "file": "email-address-disclosure.md",
+    "name": "Email Address Disclosure Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "email",
+      "pii",
+      "enumeration"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-359"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Email Address Disclosure Testing"
+  },
+  {
+    "file": "email-verification-bypass.md",
+    "name": "Email Verification Bypass",
+    "category": "logic",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "logic",
+      "email",
+      "verification",
+      "bypass"
+    ],
+    "owasp": [
+      "A04:2021",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-302",
+      "CWE-287"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Signup flow: register → verify email → login. Change email flow. Password reset flow (verification via email link). Any email-token verifica"
+  },
+  {
+    "file": "excessive-data-exposure.md",
+    "name": "Excessive Data Exposure (Redirect)",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "bopla",
+      "redirect"
+    ],
+    "owasp": [
+      "API3:2023",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-213",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": "60-broken-object-property-level-authorization",
+    "stub": true,
+    "summary": "Excessive Data Exposure (Redirect)"
+  },
+  {
+    "file": "exposed-admin-panel.md",
+    "name": "Exposed Admin Panel Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "admin",
+      "exposure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-425"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any admin interface, internal console, or privileged dashboard. \"Admin\" in URL, response body, JS bundle."
+  },
+  {
+    "file": "exposed-backup-files.md",
+    "name": "Exposed Backup Files Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "backup",
+      "exposure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-530",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"backup files exposed?\" After `88` found backup paths."
+  },
+  {
+    "file": "exposed-configuration-files.md",
+    "name": "Exposed Configuration Files (Consolidator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "config",
+      "exposure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-200",
+      "CWE-540"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"config files exposed?\" After `56` / `88` found config paths."
+  },
+  {
+    "file": "exposed-environment-files.md",
+    "name": "Exposed Environment Files Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "env",
+      "disclosure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \".env exposed?\" After `88` finds `.env` accessible."
+  },
+  {
+    "file": "exposed-git-repository.md",
+    "name": "Exposed Git Repository Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "git",
+      "disclosure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-527"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \".git exposed?\" After `88` finds `.git/` accessible."
+  },
+  {
+    "file": "expression-language-injection.md",
+    "name": "Expression Language Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "el",
+      "spel",
+      "ognl",
+      "jsp",
+      "template"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-917",
+      "CWE-94"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Java apps (Spring, Struts2, JSF, JSP, Thymeleaf, FreeMarker). Parameters used in templates, sort expressions, filter expressions, or message"
+  },
+  {
+    "file": "file-extension-validation-bypass.md",
+    "name": "File Extension Validation Bypass Testing",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "upload",
+      "extension",
+      "bypass"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-434",
+      "CWE-178"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "`75`/`76` confirm extension validation is the primary control. Denylist blocks `.php` → try variants. Allowlist blocks `.php` → try double-e"
+  },
+  {
+    "file": "horizontal-privilege-escalation.md",
+    "name": "Horizontal Privilege Escalation Testing",
+    "category": "authorization",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "authz",
+      "idor",
+      "horizontal",
+      "cross-user"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-639",
+      "CWE-639"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint with object ID in URL/body/query. Any authenticated endpoint returning user-scoped data. Any `PUT`/`DELETE`/`PATCH` on user-own"
+  },
+  {
+    "file": "html-injection.md",
+    "name": "HTML Injection Testing",
+    "category": "injection",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "injection",
+      "html",
+      "client-side"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79",
+      "CWE-80"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Parameters reflected in HTML body or attributes. Email templates rendering user input. PDF generation from HTML. Error pages, 404 pages, red"
+  },
+  {
+    "file": "http-header-injection-v2.md",
+    "name": "HTTP Header Injection Testing (Extended v2)",
+    "category": "injection",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "injection",
+      "header",
+      "host-header",
+      "cache",
+      "xff",
+      "log4shell"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-113",
+      "CWE-644"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoints reflecting header values into responses (`Location`, `Set-Cookie`, `Content-Disposition`, `Link`, custom). Password reset / email-"
+  },
+  {
+    "file": "http-request-smuggling.md",
+    "name": "HTTP Request Smuggling Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "smuggling",
+      "h2",
+      "te-cl",
+      "cl-te",
+      "desync"
+    ],
+    "owasp": [
+      "A06:2021"
+    ],
+    "cwe": [
+      "CWE-444"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app behind a proxy/CDN (Cloudflare, Akamai, nginx, HAProxy, Varnish, AWS ALB, Azure Front Door). Any app with HTTP/2 front-end terminati"
+  },
+  {
+    "file": "http-response-splitting.md",
+    "name": "HTTP Response Splitting Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "crlf",
+      "response-splitting",
+      "cache-poisoning"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-113"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "CRLF injection is already confirmed (see `05-crlf-injection.md`). Input reaches a `Location`, `Set-Cookie`, or `Content-Length` header. A re"
+  },
+  {
+    "file": "idor-bola.md",
+    "name": "idor-bola-hunter",
+    "category": "authorization",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated authorization-testing agent for IDOR (Insecure Direct Object Reference) and BOLA (Broken Object Level Authorization). Use when threat-hunting for obje"
+  },
+  {
+    "file": "iframe-clickjacking-hunter.md",
+    "name": "iframe-clickjacking-hunter",
+    "category": "client-side",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated threat-hunting agent for iframe-based UI redress attacks: clickjacking (classic and double/cursorjacking), frame-ancestors / X-Frame-Options bypass an"
+  },
+  {
+    "file": "improper-api-authentication.md",
+    "name": "Improper API Authentication (Redirect)",
+    "category": "api",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "api",
+      "auth",
+      "redirect"
+    ],
+    "owasp": [
+      "API2:2023",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "orchestrator": false,
+    "canonical": "20-weak-authentication-mechanism",
+    "stub": true,
+    "summary": "Improper API Authentication (Redirect)"
+  },
+  {
+    "file": "improper-authentication.md",
+    "name": "Improper Authentication Testing",
+    "category": "authentication",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "auth",
+      "logic"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-306",
+      "CWE-288"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Multi-step authentication flows. Parallel requests to auth endpoints. Alternate endpoints to the same resource. API vs web UI divergence. Ca"
+  },
+  {
+    "file": "improper-cache-control.md",
+    "name": "Improper Cache Control Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "cache",
+      "headers",
+      "misconfig"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-525",
+      "CWE-524"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any authenticated endpoint. Any endpoint returning sensitive data. Any page with PII or auth state. Any page with logout button (back-button"
+  },
+  {
+    "file": "improper-input-validation.md",
+    "name": "Improper Input Validation (Redirect)",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "validation",
+      "redirect"
+    ],
+    "owasp": [
+      "API8:2023",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-20"
+    ],
+    "orchestrator": false,
+    "canonical": "32-authentication-logic-flaws",
+    "stub": true,
+    "summary": "Improper Input Validation (Redirect)"
+  },
+  {
+    "file": "improper-inventory-management.md",
+    "name": "Improper Inventory Management Testing",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "inventory",
+      "shadow",
+      "zombie",
+      "version"
+    ],
+    "owasp": [
+      "API9:2023"
+    ],
+    "cwe": [
+      "CWE-1059",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any API with multiple versions (v1, v2, v3, latest, beta). Any API with `internal`, `beta`, `dev`, `test`, `staging` environments. Any API t"
+  },
+  {
+    "file": "information-disclosure.md",
+    "name": "Information Disclosure Testing (Orchestrator)",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "information",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"information disclosure?\" General recon phase of an assessment."
+  },
+  {
+    "file": "insecure-api-caching.md",
+    "name": "Insecure API Caching Testing",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "cache",
+      "cdn",
+      "misconfig"
+    ],
+    "owasp": [
+      "API8:2023",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-524",
+      "CWE-525",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any API behind a CDN (Cloudflare, Akamai, Fastly, CloudFront) or reverse proxy (Varnish, nginx proxy_cache, Squid)."
+  },
+  {
+    "file": "insecure-deserialization.md",
+    "name": "Insecure Deserialization Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "deserialization",
+      "rce",
+      "java",
+      "php",
+      "python",
+      "dotnet",
+      "ruby",
+      "node"
+    ],
+    "owasp": [
+      "A08:2021"
+    ],
+    "cwe": [
+      "CWE-502"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoints accepting serialized blobs: `view=base64(...)`, `token=...`, `session=...`, `data=...`, `state=...` Cookies that look base64/hex/b"
+  },
+  {
+    "file": "insecure-direct-url-access.md",
+    "name": "Insecure Direct URL Access Testing",
+    "category": "authorization",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "authz",
+      "direct-url",
+      "hidden-route"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-639",
+      "CWE-285"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "SPAs with client-side routing (React Router, Vue Router, Angular Router). Admin panels. Multi-page apps with hidden pages (not linked from m"
+  },
+  {
+    "file": "insecure-file-download.md",
+    "name": "Insecure File Download Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "download",
+      "idor",
+      "traversal"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-639",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint serving files to users. `?file=`, `?download=`, `?attachment=`, `?doc=`, `?id=` `/files/\u003Cid\u003E`, `/download/\u003Cid\u003E`, `/attachments/"
+  },
+  {
+    "file": "insecure-file-permissions.md",
+    "name": "Insecure File Permissions Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "permissions",
+      "upload",
+      "unix"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-732",
+      "CWE-276",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Upload endpoints (what permissions are set on uploaded files?). Sensitive files served by app (config, credentials, backups). Shared hosting"
+  },
+  {
+    "file": "insecure-http-methods.md",
+    "name": "Insecure HTTP Methods (Consolidator)",
+    "category": "misconfig",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "http-methods",
+      "dangerous",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-650",
+      "CWE-16"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"dangerous HTTP methods enabled?\" After `113` finds a suspicious method."
+  },
+  {
+    "file": "insecure-remember-me.md",
+    "name": "Insecure Remember-Me Functionality Testing",
+    "category": "authentication",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "auth",
+      "remember-me",
+      "session"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-539",
+      "CWE-613"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login page has \"Remember me\" / \"Stay signed in\". Cookie persists after session. Token-based auto-login. Any long-lived authentication token."
+  },
+  {
+    "file": "insecure-session-cookies.md",
+    "name": "Insecure Session Cookies (Orchestrator)",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "cookie",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-614",
+      "CWE-1004",
+      "CWE-1275"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any session cookie. Any auth cookie. Any cookie set after login."
+  },
+  {
+    "file": "insecure-tls-configuration.md",
+    "name": "Insecure TLS Configuration Testing (Orchestrator)",
+    "category": "misconfig",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "tls",
+      "ssl",
+      "misconfig",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-326",
+      "CWE-327",
+      "CWE-295",
+      "CWE-319"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTTPS endpoint. Any hostname with TLS."
+  },
+  {
+    "file": "insecure-token-storage.md",
+    "name": "Insecure Token Storage Testing",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "token",
+      "storage",
+      "localstorage",
+      "cookie"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-522",
+      "CWE-922",
+      "CWE-1004"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app storing tokens client-side. SPA apps (React, Vue, Angular). Mobile apps (WebView localStorage). Any `localStorage.setItem('token', ."
+  },
+  {
+    "file": "insufficient-transaction-validation.md",
+    "name": "Insufficient Transaction Validation",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "transaction",
+      "validation"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-20",
+      "CWE-345"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any transaction endpoint (order, payment, transfer, refund)."
+  },
+  {
+    "file": "internal-ip-disclosure.md",
+    "name": "Internal IP Disclosure Testing",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "internal-ip",
+      "network"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-497"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Internal IP Disclosure Testing"
+  },
+  {
+    "file": "internal-network-information-disclosure.md",
+    "name": "Internal Network Information Disclosure",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "network",
+      "topology"
+    ],
+    "owasp": [
+      "A05:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Internal Network Information Disclosure"
+  },
+  {
+    "file": "inventory-manipulation.md",
+    "name": "Inventory Manipulation (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "inventory",
+      "stock",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-362"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Inventory Manipulation (Consolidator)"
+  },
+  {
+    "file": "javascript-injection.md",
+    "name": "JavaScript Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "javascript",
+      "client-side",
+      "eval"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79",
+      "CWE-94",
+      "CWE-95"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Parameters reflected inside `\u003Cscript\u003E` blocks. `eval` / `Function` / `setTimeout(string)` sinks reachable from input. Client-side template e"
+  },
+  {
+    "file": "jwt-misconfiguration.md",
+    "name": "JWT Misconfiguration Testing (Orchestrator)",
+    "category": "session",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "session",
+      "jwt",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A07:2021",
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-345",
+      "CWE-347"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any JWT in cookie / header / body / storage. Any `Authorization: Bearer \u003CJWT\u003E`. Any `id_token` (OIDC). Any access / refresh token. Any \"toke"
+  },
+  {
+    "file": "ldap-injection.md",
+    "name": "LDAP Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "ldap",
+      "directory",
+      "ad"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-90"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login forms backed by LDAP/AD (corporate SSO, VPN, internal apps). Search endpoints querying a directory (`?user=`, `?email=`, `?group=`). E"
+  },
+  {
+    "file": "local-code-execution.md",
+    "name": "Local Code Execution Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "js",
+      "client-side",
+      "code-execution",
+      "local"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79",
+      "CWE-94",
+      "CWE-95"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"can code execute in the browser?\" as an outcome. SPA / client-side-heavy apps. JS-heavy frameworks (React, Vue, Angular, Svelte"
+  },
+  {
+    "file": "local-file-inclusion.md",
+    "name": "Local File Inclusion (LFI) Testing",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "lfi",
+      "include",
+      "rce"
+    ],
+    "owasp": [
+      "A03:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-98",
+      "CWE-22",
+      "CWE-829"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "URL param looks like a page/template name (`?page=`, `?view=`, `?template=`, `?lang=`). Endpoint processes files (render, include, eval). PH"
+  },
+  {
+    "file": "log-injection.md",
+    "name": "Log Injection Testing",
+    "category": "injection",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "injection",
+      "log",
+      "log-forging"
+    ],
+    "owasp": [
+      "A09:2021"
+    ],
+    "cwe": [
+      "CWE-117",
+      "CWE-93"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any user input that may be logged (login attempts, requests, errors, user-agents, referers, headers, search queries, contact forms). Admin p"
+  },
+  {
+    "file": "malicious-file-upload.md",
+    "name": "Malicious File Upload Testing (Orchestrator)",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "upload",
+      "malicious",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-434"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any file upload endpoint where you suspect malicious files are not fully filtered. After `75` confirms upload works. Any upload where the fi"
+  },
+  {
+    "file": "mass-assignment.md",
+    "name": "Mass Assignment Testing",
+    "category": "authorization",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "authz",
+      "mass-assignment",
+      "over-posting",
+      "api"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A08:2021"
+    ],
+    "cwe": [
+      "CWE-915",
+      "CWE-915",
+      "CWE-269"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint accepting JSON body. Any `POST`/`PUT`/`PATCH` on user / profile / account / settings. Any signup / registration. Any GraphQL mu"
+  },
+  {
+    "file": "metadata-exposure.md",
+    "name": "Metadata Exposure Testing",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "metadata",
+      "exif"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Metadata Exposure Testing"
+  },
+  {
+    "file": "mfa-bypass.md",
+    "name": "MFA Bypass Testing",
+    "category": "authentication",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "auth",
+      "mfa",
+      "bypass"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-304"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "MFA challenge step exists (TOTP, SMS, email, push, WebAuthn). After login with valid username/password. Any MFA-protected flow."
+  },
+  {
+    "file": "mime-type-validation-bypass.md",
+    "name": "MIME Type Validation Bypass Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "upload",
+      "mime",
+      "magic-bytes",
+      "bypass"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-434",
+      "CWE-436"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Upload rejects based on `Content-Type` header (`application/x-php` rejected, `image/jpeg` accepted). Upload rejects based on magic bytes (fi"
+  },
+  {
+    "file": "missing-account-lockout.md",
+    "name": "Missing Account Lockout Testing",
+    "category": "authentication",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "auth",
+      "lockout"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-307"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login endpoint (form or API). OTP / 2FA endpoints. Password-reset token endpoints. API auth endpoints. SSH/RDP/VPN forms (if in scope)."
+  },
+  {
+    "file": "missing-api-authentication.md",
+    "name": "Missing API Authentication (Redirect)",
+    "category": "api",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "api",
+      "auth",
+      "redirect"
+    ],
+    "owasp": [
+      "API2:2023",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-306"
+    ],
+    "orchestrator": false,
+    "canonical": "54-missing-function-level-access-control",
+    "stub": true,
+    "summary": "Missing API Authentication (Redirect)"
+  },
+  {
+    "file": "missing-csp.md",
+    "name": "Missing Content-Security-Policy (CSP) Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "headers",
+      "csp",
+      "misconfig"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-693"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTML response — especially pages that render user input."
+  },
+  {
+    "file": "missing-function-level-access-control.md",
+    "name": "Missing Function-Level Access Control Testing",
+    "category": "authorization",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "authz",
+      "function-level",
+      "missing-authz"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-862",
+      "CWE-285"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any state-changing endpoint (`POST`/`PUT`/`PATCH`/`DELETE`). Any endpoint returning sensitive data. Any admin/privileged function. Any endpo"
+  },
+  {
+    "file": "missing-hsts.md",
+    "name": "Missing HSTS Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "headers",
+      "hsts",
+      "tls",
+      "misconfig"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-319",
+      "CWE-1021"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTTPS endpoint. Especially login, auth, session-bearing pages."
+  },
+  {
+    "file": "missing-httponly-flag.md",
+    "name": "Missing HttpOnly Flag Testing",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "cookie",
+      "httponly",
+      "xss"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-1004",
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any session cookie. Any auth cookie. Any cookie containing sensitive data. Any cookie used for CSRF / remember-me / preferences with securit"
+  },
+  {
+    "file": "missing-https-enforcement.md",
+    "name": "Missing HTTPS Enforcement Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "https",
+      "redirect",
+      "tls"
+    ],
+    "owasp": [
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-319",
+      "CWE-311"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTTPS-capable endpoint."
+  },
+  {
+    "file": "missing-secure-flag.md",
+    "name": "Missing Secure Flag Testing",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "cookie",
+      "secure",
+      "tls"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-614"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any session cookie. Any auth cookie. Any cookie sent on HTTPS endpoints. Any app with HTTP-to-HTTPS redirect (downgrade window)."
+  },
+  {
+    "file": "missing-security-headers.md",
+    "name": "Missing Security Headers Testing (Orchestrator)",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "headers",
+      "misconfig",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-693",
+      "CWE-1021"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Entry point for a header-security assessment. Run once per target."
+  },
+  {
+    "file": "multi-tenant-isolation-failure.md",
+    "name": "Multi-Tenant Isolation Failure Testing",
+    "category": "authorization",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "authz",
+      "multi-tenant",
+      "tenant",
+      "isolation"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-639",
+      "CWE-285"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "SaaS apps with tenants/orgs/companies/workspaces/teams. Multi-tenant APIs. Apps with subdomain-per-tenant (`tenant.app.com`). Apps with tena"
+  },
+  {
+    "file": "mutation-xss.md",
+    "name": "Mutation XSS (mXSS) Testing",
+    "category": "xss",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "xss",
+      "mxss",
+      "dom",
+      "parser",
+      "sanitizer-bypass"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Application uses `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`, or `jQuery.html` with a sanitiser. DOMPurify / Sanitizer "
+  },
+  {
+    "file": "negative-quantity-manipulation.md",
+    "name": "Negative Quantity Manipulation (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "quantity",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Negative Quantity Manipulation (Consolidator)"
+  },
+  {
+    "file": "nosql-injection-v2.md",
+    "name": "NoSQL Injection Testing (Extended v2)",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "nosql",
+      "mongodb",
+      "couchdb",
+      "redis",
+      "cassandra",
+      "graphql"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-943"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "JSON APIs on MongoDB/CouchDB. Login endpoints accepting JSON. URL-encoded forms with `[$op]=` syntax. GraphQL resolvers passing input to NoS"
+  },
+  {
+    "file": "open-redirect.md",
+    "name": "Open Redirect Testing",
+    "category": "injection",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "redirect",
+      "open-redirect",
+      "phishing",
+      "oauth"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-601"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login flows (`?next=`, `?redirect=`, `?return=`, `?continue=`, `?returnUrl=`, `?returnTo=`, `?url=`, `?target=`, `?dest=`, `?destination=`, "
+  },
+  {
+    "file": "order-manipulation.md",
+    "name": "Order Manipulation (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "order",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Order Manipulation (Consolidator)"
+  },
+  {
+    "file": "os-command-injection.md",
+    "name": "OS Command Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "rce",
+      "command"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-78",
+      "CWE-77"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Parameters that look like filenames, hosts, IPs, URLs, or search terms passed to system tools (ping, nslookup, convert, ffmpeg, git, tar, cu"
+  },
+  {
+    "file": "otp-validation-logic-flaws.md",
+    "name": "OTP Validation Logic Flaws",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "otp",
+      "mfa",
+      "validation",
+      "logic"
+    ],
+    "owasp": [
+      "A04:2021",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-307",
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "2FA TOTP / SMS / email OTP endpoint. Password reset OTP. Login OTP. Signup OTP. Any \"enter 6-digit code\" flow."
+  },
+  {
+    "file": "parameter-based-authorization-bypass.md",
+    "name": "Parameter-Based Authorization Bypass Testing",
+    "category": "authorization",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "authz",
+      "parameter",
+      "role",
+      "idor"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-285",
+      "CWE-639",
+      "CWE-915"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint accepting role-like parameters. Any endpoint accepting user/object IDs. Any endpoint accepting tenant/org parameters. Any endpo"
+  },
+  {
+    "file": "password-disclosure.md",
+    "name": "Password Disclosure Testing",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "password",
+      "hash"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-256",
+      "CWE-522",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Password Disclosure Testing"
+  },
+  {
+    "file": "password-reset-token-leakage.md",
+    "name": "Password Reset Token Leakage Testing",
+    "category": "authentication",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "auth",
+      "token",
+      "leakage"
+    ],
+    "owasp": [
+      "A07:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-598",
+      "CWE-532"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Reset link contains a token in the URL. Reset page loads third-party resources (analytics, fonts, pixels). Reset page has external links. Re"
+  },
+  {
+    "file": "path-traversal.md",
+    "name": "Path Traversal Testing (Orchestrator)",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "traversal",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-23",
+      "CWE-35"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any param that looks like a filename, path, or file ID. Download endpoints (`?file=`, `?path=`, `?filename=`). Include-style endpoints (`?pa"
+  },
+  {
+    "file": "payment-bypass.md",
+    "name": "Payment Bypass (Consolidator)",
+    "category": "logic",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "logic",
+      "payment",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-841"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Payment Bypass (Consolidator)"
+  },
+  {
+    "file": "payment-verification-bypass.md",
+    "name": "Payment Verification Bypass Testing",
+    "category": "logic",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "logic",
+      "payment",
+      "verification",
+      "webhook"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-345",
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Payment flow with callback / webhook from provider (Stripe, PayPal, Razorpay, etc.). Endpoint `/payment/verify`, `/payment/callback`, `/webh"
+  },
+  {
+    "file": "predictable-resource-identifiers.md",
+    "name": "Predictable Resource Identifiers Testing",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "predictable",
+      "idor",
+      "enumeration"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-330",
+      "CWE-340",
+      "CWE-639"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint with an object ID parameter. Especially: File IDs (`/files/1234`) Order IDs (`/orders/1234`) User IDs (`/users/1234`) Invite to"
+  },
+  {
+    "file": "price-manipulation.md",
+    "name": "Price Manipulation (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "price",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840",
+      "CWE-841"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Price Manipulation (Consolidator)"
+  },
+  {
+    "file": "privilege-escalation.md",
+    "name": "Privilege Escalation Testing (Orchestrator)",
+    "category": "authorization",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "authz",
+      "privilege-escalation",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-269",
+      "CWE-285",
+      "CWE-639"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Entry point for any authz assessment. When roles exist (admin, user, guest, tenant, org, team). When objects have ownership. When a client s"
+  },
+  {
+    "file": "race-condition.md",
+    "name": "Race Condition (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "race",
+      "consolidator",
+      "duplicate"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-362"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Race Condition (Consolidator)"
+  },
+  {
+    "file": "race-conditions.md",
+    "name": "Race Conditions Testing",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "race",
+      "toctou",
+      "concurrency",
+      "single-packet",
+      "last-byte-sync"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-362",
+      "CWE-367",
+      "CWE-364"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any state-changing endpoint where concurrent requests could both succeed. MFA / OTP verification. Coupon / promo code redemption. Balance / "
+  },
+  {
+    "file": "rate-limit-bypass.md",
+    "name": "Rate Limit Bypass (Consolidator)",
+    "category": "logic",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "rate-limit",
+      "bypass",
+      "consolidator",
+      "duplicate"
+    ],
+    "owasp": [
+      "A04:2021",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-799",
+      "CWE-307"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Rate Limit Bypass (Consolidator)"
+  },
+  {
+    "file": "reflected-xss.md",
+    "name": "Reflected Cross-Site Scripting Testing",
+    "category": "xss",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "xss",
+      "reflected",
+      "client-side"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any parameter reflected in the response body (search, error, redirect, `next=`, `q=`, `lang=`, `callback=`). Endpoints returning HTML, SVG, "
+  },
+  {
+    "file": "refresh-token-mismanagement.md",
+    "name": "Refresh Token Mismanagement Testing",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "refresh-token",
+      "rotation",
+      "revocation"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-613",
+      "CWE-522",
+      "CWE-384"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any OAuth/OIDC flow (authorization code + PKCE). Any custom access/refresh token system. Any app with \"remember me\" backed by refresh. Any S"
+  },
+  {
+    "file": "refund-abuse.md",
+    "name": "Refund Abuse (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "refund",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Refund Abuse (Consolidator)"
+  },
+  {
+    "file": "remote-code-execution.md",
+    "name": "Remote Code Execution (RCE) Testing (Consolidator)",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "rce",
+      "consolidator",
+      "outcome"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-94",
+      "CWE-78",
+      "CWE-502",
+      "CWE-917"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"can you get RCE?\" (outcome, single finding). You've confirmed RCE via multiple techniques and need to consolidate. Report needs"
+  },
+  {
+    "file": "remote-file-inclusion.md",
+    "name": "Remote File Inclusion (RFI) Testing",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "rfi",
+      "include",
+      "rce",
+      "oob"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-98",
+      "CWE-829"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Include-style endpoints (`?page=`, `?lang=`, `?template=`). PHP with `allow_url_include=On` (very rare on modern PHP). Any language with URL"
+  },
+  {
+    "file": "rest-api-misconfiguration.md",
+    "name": "REST API Misconfiguration Testing",
+    "category": "api",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "api",
+      "rest",
+      "misconfig"
+    ],
+    "owasp": [
+      "API8:2023",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-16",
+      "CWE-650",
+      "CWE-209"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any REST API endpoint. Any OpenAPI/Swagger documented API. Any JSON-over-HTTP API."
+  },
+  {
+    "file": "secret-key-exposure.md",
+    "name": "Secret Key Exposure Testing",
+    "category": "misconfig",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "secret",
+      "hmac",
+      "jwt-secret"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-798",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Secret Key Exposure Testing"
+  },
+  {
+    "file": "self-xss.md",
+    "name": "Self-XSS Testing",
+    "category": "xss",
+    "severity": "low",
+    "tags": [
+      "vapt",
+      "xss",
+      "self-xss",
+      "social-engineering"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Fields that accept HTML/JS and render it back to the same user (preview, \"view as\", \"share preview\", \"raw HTML\" inputs). Endpoints that echo"
+  },
+  {
+    "file": "sensitive-data-in-browser-cache.md",
+    "name": "Sensitive Data in Browser Cache Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "cache",
+      "browser",
+      "back-button"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-525",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any authenticated page. Any page with PII (account, payment, orders). Any page with logout button."
+  },
+  {
+    "file": "sensitive-file-exposure.md",
+    "name": "Sensitive File Exposure Testing",
+    "category": "file",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "file",
+      "exposure",
+      "disclosure",
+      "sensitive"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-200",
+      "CWE-540"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Client asks \"are sensitive files exposed?\" After `56` or `87` finds candidates. When a single finding needs \"here's what's exposed\" summary."
+  },
+  {
+    "file": "sensitive-information-exposure.md",
+    "name": "Sensitive Information Exposure (Orchestrator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Sensitive Information Exposure (Orchestrator)"
+  },
+  {
+    "file": "session-fixation.md",
+    "name": "Session Fixation Testing",
+    "category": "authentication",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "auth",
+      "session",
+      "fixation",
+      "cookie"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-384",
+      "CWE-613"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login endpoint (any auth). SSO / OAuth flows. \"Remember me\" flows. Any flow where a session cookie exists before login. Password reset flows"
+  },
+  {
+    "file": "session-hijacking.md",
+    "name": "Session Hijacking Testing (Orchestrator)",
+    "category": "session",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "session",
+      "hijacking",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-384",
+      "CWE-613",
+      "CWE-1004"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Entry point for any session security assessment. When a client says \"check session management\" without specifics. After `19`–`32` (auth) and"
+  },
+  {
+    "file": "session-not-invalidated-after-password-change.md",
+    "name": "Session Not Invalidated After Password Change",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "password-change",
+      "session-invalidation"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-613",
+      "CWE-384"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Password change endpoint. Password reset endpoint. Any session lifecycle where the user changes credentials. Multi-device apps. Any app wher"
+  },
+  {
+    "file": "session-token-leakage.md",
+    "name": "Session Token Leakage Testing",
+    "category": "session",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "session",
+      "leakage",
+      "referer",
+      "xss",
+      "logs"
+    ],
+    "owasp": [
+      "A07:2021",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-598",
+      "CWE-532"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any session cookie or token. Any page with external resources (analytics, fonts, CDNs). Any redirect / login flow. Any URL that may contain "
+  },
+  {
+    "file": "source-code-disclosure.md",
+    "name": "Source Code Disclosure (Consolidator)",
+    "category": "misconfig",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "source",
+      "disclosure",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-538",
+      "CWE-540"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Server returns source instead of executing it. Source maps (`.js.map`) present. `.bak` files. `php://filter` LFI."
+  },
+  {
+    "file": "source-map-exposure.md",
+    "name": "Source Map Exposure Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "source-map",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-540",
+      "CWE-200"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Source Map Exposure Testing (Consolidator)"
+  },
+  {
+    "file": "sql-injection.md",
+    "name": "SQL & NoSQL Injection Testing (Classic, Blind, Time-Based, Error-Based, Union-Based, NoSQL)",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "sqli",
+      "blind-sqli",
+      "time-based",
+      "error-based",
+      "union-based",
+      "nosql",
+      "mongodb",
+      "couchdb",
+      "redis"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89",
+      "CWE-943"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "SQL (relational) Any parameter (query string, body, header, cookie) that reaches a SQL query: search, filter, sort, login, ID lookups (`?id="
+  },
+  {
+    "file": "ssi-injection.md",
+    "name": "Server-Side Include (SSI) Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "ssi",
+      "include",
+      "rce"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-97",
+      "CWE-79",
+      "CWE-94"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint where user input is rendered into HTML that might be SSI-processed. `.shtml`, `.shtm`, `.stm` file extensions. Apache with `mod"
+  },
+  {
+    "file": "ssrf-hunter.md",
+    "name": "ssrf-hunter",
+    "category": "injection",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated threat-hunting agent for Server-Side Request Forgery (SSRF). Use when hunting for server-side functions that fetch a URL/host/path on the attacker's b"
+  },
+  {
+    "file": "ssti-hunter.md",
+    "name": "ssti-hunter",
+    "category": "injection",
+    "severity": "",
+    "tags": [],
+    "owasp": [],
+    "cwe": [],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Automated threat-hunting agent for Server-Side Template Injection (SSTI). Use when hunting for user input that reaches a template-rendering engine (Jinja2, Twig"
+  },
+  {
+    "file": "stack-trace-disclosure.md",
+    "name": "Stack Trace Disclosure Testing (Consolidator)",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "stack-trace",
+      "consolidator"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-209",
+      "CWE-497"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Stack Trace Disclosure Testing (Consolidator)"
+  },
+  {
+    "file": "stored-xss.md",
+    "name": "Stored Cross-Site Scripting Testing",
+    "category": "xss",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "xss",
+      "stored",
+      "persistent",
+      "client-side"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-79"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Profile fields, comments, reviews, tickets, chat messages, usernames, bios, avatars, file names, upload metadata. Admin panels that render u"
+  },
+  {
+    "file": "technology-stack-disclosure.md",
+    "name": "Technology Stack Disclosure Testing",
+    "category": "misconfig",
+    "severity": "low",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "tech-stack",
+      "fingerprint"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-497"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any response, especially headers and error pages."
+  },
+  {
+    "file": "time-based-sql-injection.md",
+    "name": "Time-Based SQL Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "sqli",
+      "time-based",
+      "blind"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Blind SQLi with no boolean oracle. Parameters returning uniform responses regardless of predicate. Login endpoints where only \"invalid\" is r"
+  },
+  {
+    "file": "transaction-replay.md",
+    "name": "Transaction Replay Testing",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "replay",
+      "transaction",
+      "idempotency"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-294",
+      "CWE-345",
+      "CWE-840"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Payment / charge endpoint (sequential retry). Password reset token. Email verification link. Invite code. One-time token. Webhook (provider "
+  },
+  {
+    "file": "ui-redressing.md",
+    "name": "UI Redressing Testing",
+    "category": "client-side",
+    "severity": "medium-high",
+    "tags": [
+      "vapt",
+      "ui-redress",
+      "clickjacking",
+      "tabnabbing",
+      "overlay"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-1021",
+      "CWE-346"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app where user interaction can be coerced. Pages with sensitive actions (login, transfer, delete, share). Pages that load untrusted exte"
+  },
+  {
+    "file": "union-based-sql-injection.md",
+    "name": "Union-Based SQL Injection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "injection",
+      "sqli",
+      "union"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-89"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoint reflects DB data (search results, product listings, articles). Error messages reveal column count or type mismatches. Union queries"
+  },
+  {
+    "file": "unnecessary-http-methods-enabled.md",
+    "name": "Unnecessary HTTP Methods Testing",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "http-methods",
+      "misconfig"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-650"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint. Especially APIs and root paths."
+  },
+  {
+    "file": "unrestricted-file-upload.md",
+    "name": "Unrestricted File Upload Testing (Orchestrator)",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "upload",
+      "orchestrator"
+    ],
+    "owasp": [
+      "A04:2021",
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-434",
+      "CWE-436"
+    ],
+    "orchestrator": true,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint accepting multipart form data with a file. Avatar, attachment, document, media, import, CSV, config upload. API upload (`POST` "
+  },
+  {
+    "file": "unrestricted-resource-consumption.md",
+    "name": "Unrestricted Resource Consumption Testing",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "dos",
+      "resource",
+      "quota",
+      "rate-limit"
+    ],
+    "owasp": [
+      "API4:2023",
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-400",
+      "CWE-770",
+      "CWE-799"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any API endpoint with: Pagination params (`limit`, `offset`, `page`, `page_size`, `per_page`) Search / filter (expensive queries) Batch endp"
+  },
+  {
+    "file": "unsafe-api-consumption.md",
+    "name": "Unsafe API Consumption Testing",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "api",
+      "ssrf",
+      "third-party",
+      "trust",
+      "redirect"
+    ],
+    "owasp": [
+      "API10:2023"
+    ],
+    "cwe": [
+      "CWE-918",
+      "CWE-346",
+      "CWE-295"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app that calls a third-party API: User-configured webhook URLs User-configured integration endpoints (Slack, Zapier, etc.) URL shortener"
+  },
+  {
+    "file": "unsafe-reflection.md",
+    "name": "Unsafe Reflection Testing",
+    "category": "injection",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "reflection",
+      "rce",
+      "java",
+      "python",
+      "dotnet",
+      "php",
+      "ruby",
+      "node"
+    ],
+    "owasp": [
+      "A03:2021",
+      "A08:2021"
+    ],
+    "cwe": [
+      "CWE-470",
+      "CWE-94",
+      "CWE-502"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint accepting a \"class name\", \"type\", \"method\", \"function\", \"action\", \"handler\", \"plugin\", \"module\", \"template\", or \"view\" paramete"
+  },
+  {
+    "file": "user-id-disclosure.md",
+    "name": "User ID Disclosure Testing",
+    "category": "misconfig",
+    "severity": "low-medium",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "user-id",
+      "enumeration",
+      "pii"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-359"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "User ID Disclosure Testing"
+  },
+  {
+    "file": "username-enumeration.md",
+    "name": "Username Enumeration Testing",
+    "category": "authentication",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "auth",
+      "enumeration"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-204",
+      "CWE-203"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Login endpoint. Registration endpoint (\"email already in use\"). Password reset endpoint (\"email sent\" vs \"no such user\"). Anywhere a user id"
+  },
+  {
+    "file": "verbose-error-messages.md",
+    "name": "Verbose Error Message Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "error",
+      "disclosure",
+      "stack-trace"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-209",
+      "CWE-200",
+      "CWE-497"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any endpoint that produces 4xx/5xx errors. Any app with a non-generic error page."
+  },
+  {
+    "file": "version-disclosure.md",
+    "name": "Version Disclosure Testing",
+    "category": "misconfig",
+    "severity": "low",
+    "tags": [
+      "vapt",
+      "disclosure",
+      "version",
+      "banner"
+    ],
+    "owasp": [
+      "A05:2021"
+    ],
+    "cwe": [
+      "CWE-200",
+      "CWE-497"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any response. Especially headers, error pages, HTML comments, static files."
+  },
+  {
+    "file": "vertical-privilege-escalation.md",
+    "name": "Vertical Privilege Escalation Testing",
+    "category": "authorization",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "authz",
+      "privilege",
+      "role",
+      "vertical"
+    ],
+    "owasp": [
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-269",
+      "CWE-285"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any app with multiple roles (user, admin, superadmin). Admin panels. Role-restricted features (delete user, manage billing, audit log). Role"
+  },
+  {
+    "file": "weak-api-authorization.md",
+    "name": "Weak API Authorization (Redirect)",
+    "category": "api",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "api",
+      "authz",
+      "redirect"
+    ],
+    "owasp": [
+      "API1:2023",
+      "API5:2023",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-285",
+      "CWE-639"
+    ],
+    "orchestrator": false,
+    "canonical": "51-privilege-escalation",
+    "stub": true,
+    "summary": "Weak API Authorization (Redirect)"
+  },
+  {
+    "file": "weak-authentication-mechanism.md",
+    "name": "Weak Authentication Mechanism Testing",
+    "category": "authentication",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "auth",
+      "mechanism"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-287",
+      "CWE-306",
+      "CWE-307"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Custom auth (not standard OIDC/SAML). Auth decisions made client-side. \"Remember me\" / \"stay signed in\" cookies. API keys, JWT, basic auth, "
+  },
+  {
+    "file": "weak-cipher-suites.md",
+    "name": "Weak Cipher Suites Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "tls",
+      "ciphers",
+      "ssl"
+    ],
+    "owasp": [
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-327",
+      "CWE-326"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTTPS endpoint."
+  },
+  {
+    "file": "weak-jwt-signing-configuration.md",
+    "name": "Weak JWT Signing Configuration Testing",
+    "category": "session",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "session",
+      "jwt",
+      "alg-none",
+      "confusion",
+      "weak-secret"
+    ],
+    "owasp": [
+      "A07:2021",
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-345",
+      "CWE-347",
+      "CWE-757"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any JWT in cookie / header / body. Any `Authorization: Bearer \u003Cjwt\u003E`. Any `id_token`. Any OAuth/OIDC access token. Any custom JWT."
+  },
+  {
+    "file": "weak-password-policy.md",
+    "name": "Weak Password Policy Testing",
+    "category": "authentication",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "auth",
+      "password-policy"
+    ],
+    "owasp": [
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-521"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Registration endpoint. Change-password / reset-password endpoint. Admin-created accounts. Any endpoint accepting a `password` field."
+  },
+  {
+    "file": "weak-ssl-tls-protocols.md",
+    "name": "Weak SSL/TLS Protocols Testing",
+    "category": "misconfig",
+    "severity": "medium",
+    "tags": [
+      "vapt",
+      "tls",
+      "protocols",
+      "ssl"
+    ],
+    "owasp": [
+      "A02:2021"
+    ],
+    "cwe": [
+      "CWE-327",
+      "CWE-326"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any HTTPS endpoint. Especially if client's TLS is old."
+  },
+  {
+    "file": "websocket-authentication-issues.md",
+    "name": "WebSocket Authentication Issues (Redirect)",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "websocket",
+      "auth",
+      "redirect"
+    ],
+    "owasp": [
+      "API2:2023",
+      "A07:2021"
+    ],
+    "cwe": [
+      "CWE-306",
+      "CWE-287"
+    ],
+    "orchestrator": false,
+    "canonical": "46-cross-site-websocket-hijacking",
+    "stub": true,
+    "summary": "WebSocket Authentication Issues (Redirect)"
+  },
+  {
+    "file": "websocket-authorization-issues.md",
+    "name": "WebSocket Authorization Issues Testing",
+    "category": "api",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "websocket",
+      "authz",
+      "per-message"
+    ],
+    "owasp": [
+      "API1:2023",
+      "API5:2023",
+      "A01:2021"
+    ],
+    "cwe": [
+      "CWE-285",
+      "CWE-862",
+      "CWE-639"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any WebSocket endpoint after handshake: Chat (`type: message`, `channel: X`) Notifications (`subscribe channel: user:123`) Live updates (`or"
+  },
+  {
+    "file": "workflow-bypass.md",
+    "name": "Workflow Bypass (Consolidator)",
+    "category": "logic",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "logic",
+      "workflow",
+      "consolidator"
+    ],
+    "owasp": [
+      "A04:2021"
+    ],
+    "cwe": [
+      "CWE-841"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Workflow Bypass (Consolidator)"
+  },
+  {
+    "file": "xml-injection.md",
+    "name": "XML Injection Testing",
+    "category": "injection",
+    "severity": "high",
+    "tags": [
+      "vapt",
+      "injection",
+      "xml",
+      "xxe",
+      "parser"
+    ],
+    "owasp": [
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-91",
+      "CWE-611",
+      "CWE-776"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Endpoint accepts `Content-Type: application/xml`, `text/xml`, `application/soap+xml`. Input is embedded inside an XML document on the server"
+  },
+  {
+    "file": "zip-slip.md",
+    "name": "Zip Slip Testing",
+    "category": "file",
+    "severity": "critical",
+    "tags": [
+      "vapt",
+      "file",
+      "zip",
+      "extraction",
+      "traversal",
+      "rce"
+    ],
+    "owasp": [
+      "A01:2021",
+      "A03:2021"
+    ],
+    "cwe": [
+      "CWE-22",
+      "CWE-23"
+    ],
+    "orchestrator": false,
+    "canonical": null,
+    "stub": false,
+    "summary": "Any archive upload (`.zip`, `.tar`, `.tar.gz`, `.tgz`, `.rar`, `.7z`, `.jar`, `.war`, `.apk`, `.ipa`, `.docx`, `.xlsx`, `.pptx`). Any endpoi"
+  }
+]
